@@ -31,7 +31,8 @@ form
 {
     border-radius:0.2rem;
     height: 2.5rem;
-    width:40rem;
+    width:100%;
+    max-width:40rem;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -48,10 +49,10 @@ select
 }
 input[type="text"]
 {
-    width:85rem;
+    width:100%;
     height:1.95rem;
     border:none;
-    margin: 0;
+    margin:0;
 }
 .end
 {
@@ -115,6 +116,7 @@ section img
  {
     background-color:whitesmoke;
     height:20rem;
+    width:90%;
     display: flex;
     flex-direction:column;
     justify-content:center;
@@ -148,7 +150,7 @@ footer
     text-align: center;
      padding-bottom:0.5rem ;
 }
-@media (max-width:380px)
+@media (max-width:768px)
 {
     #order,.right, .gps,select 
     {
@@ -236,5 +238,14 @@ footer
     header img 
     {
         width:6rem;
+    }
+    header
+    {
+        padding:0.5rem;
+        gap:0.5rem;
+    }
+    .left a
+    {
+        font-size:0.7rem;
     }
 }
